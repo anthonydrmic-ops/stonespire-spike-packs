@@ -1,25 +1,25 @@
 {
-  "version": 95,
-  "url": "https://github.com/anthonydrmic-ops/stonespire-spike-packs/releases/download/stage2-v95/stage2_v95.pck",
-  "sha256": "600e8168f87112ae03336f1709a5c44a0c8a873ac633e3641bdf7584cb838fd7",
+  "version": 96,
+  "url": "https://github.com/anthonydrmic-ops/stonespire-spike-packs/releases/download/stage2-v96/stage2_v96.pck",
+  "sha256": "6e2281e816dff0dd5ad15c494d6957917999cfaa9d20a88d099279d115774bf3",
   "engine": "4.7.1",
-  "bytes": 285300,
-  "src": "4e44d5e763ef534d",
-  "set": 95,
+  "bytes": 285332,
+  "src": "8c90a4eeb5e4435e",
+  "set": 96,
   "entry": "res://ui/shell.tscn",
-  "commit": "c5963fae",
-  "built": "2026-12-30T09:31:07.437Z",
+  "commit": "8d2695d8",
+  "built": "2026-12-30T13:06:14.865Z",
   "stage2Knows": [
     "ui"
   ],
   "layers": {
     "code": {
-      "version": 95,
-      "url": "https://github.com/anthonydrmic-ops/stonespire-spike-packs/releases/download/code-v95/code_v95.pck",
-      "sha256": "2af25f51a66feca93192c20facb06619e68b4b5761aeac36047d2509bc2d190e",
-      "bytes": 69480156,
-      "src": "3b8f1941345f0cd4",
-      "nid": "427b389cf6dad9e1"
+      "version": 96,
+      "url": "https://github.com/anthonydrmic-ops/stonespire-spike-packs/releases/download/code-v96/code_v96.pck",
+      "sha256": "8bf5ece1e9b09d93fc5922cc1569ede054f1df2a93678af71faee7ec08c0e616",
+      "bytes": 69514612,
+      "src": "7f2bd267f7d09012",
+      "nid": "6a163a29dcb66622"
     },
     "art": {
       "version": 89,
@@ -30,12 +30,12 @@
       "nid": "91e331153548f8b1"
     },
     "audio": {
-      "version": 93,
-      "url": "https://github.com/anthonydrmic-ops/stonespire-spike-packs/releases/download/audio-v93/audio_v93.pck",
-      "sha256": "99c48abf9b50fd42fba4d6ac3282be85d948b0df8dcce3eb0e4998cd3acd2c1c",
-      "bytes": 70578688,
-      "src": "12f0a6f0bfb03392",
-      "nid": "f055e6eba244abbd"
+      "version": 96,
+      "url": "https://github.com/anthonydrmic-ops/stonespire-spike-packs/releases/download/audio-v96/audio_v96.pck",
+      "sha256": "0203239b8afa656be7c003873278f4f3d0a5a814e4744104a260c26032634cfb",
+      "bytes": 70578592,
+      "src": "f8ae6035099d6933",
+      "nid": "8346c70a784dbcb5"
     }
   },
   "music": {
