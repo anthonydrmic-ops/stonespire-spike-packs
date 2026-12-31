@@ -1,25 +1,25 @@
 {
-  "version": 99,
-  "url": "https://github.com/anthonydrmic-ops/stonespire-spike-packs/releases/download/stage2-v99/stage2_v99.pck",
-  "sha256": "6e2281e816dff0dd5ad15c494d6957917999cfaa9d20a88d099279d115774bf3",
+  "version": 100,
+  "url": "https://github.com/anthonydrmic-ops/stonespire-spike-packs/releases/download/stage2-v100/stage2_v100.pck",
+  "sha256": "12a6cc8091507aa36c35b2cea48ce53db39797f5032c31b5383b3d476507448a",
   "engine": "4.7.1",
-  "bytes": 285332,
-  "src": "8c90a4eeb5e4435e",
-  "set": 99,
+  "bytes": 285460,
+  "src": "3ae118e8d965b3f5",
+  "set": 100,
   "entry": "res://ui/shell.tscn",
-  "commit": "ed436585",
-  "built": "2026-12-31T13:36:07.364Z",
+  "commit": "0e74b8e5",
+  "built": "2026-12-31T21:02:38.648Z",
   "stage2Knows": [
     "ui"
   ],
   "layers": {
     "code": {
-      "version": 99,
-      "url": "https://github.com/anthonydrmic-ops/stonespire-spike-packs/releases/download/code-v99/code_v99.pck",
-      "sha256": "cc98e1f950c851a8f9aa2415f1a59be3930ce68160598770551877bd4c6d4e4d",
-      "bytes": 72394648,
-      "src": "e2fba3e7133841e2",
-      "nid": "a0caa3878861d26b"
+      "version": 100,
+      "url": "https://github.com/anthonydrmic-ops/stonespire-spike-packs/releases/download/code-v100/code_v100.pck",
+      "sha256": "19e53a3f952b301408a495a1827bfc4e5badcad041ae48a0baf52f6725ea70ac",
+      "bytes": 82935772,
+      "src": "d10ee2ae28e284ac",
+      "nid": "21981089a02e5565"
     },
     "art": {
       "version": 89,
